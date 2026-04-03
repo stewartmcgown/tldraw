@@ -24,6 +24,4 @@ if (typeof window !== 'undefined') {
 	if (process.env.NODE_ENV === 'development') {
 		;(window as any).hardReset = hardReset
 	}
-	// window.__tldraw__hardReset is used to inject the logic into the tldraw library
-	;(window as any).__tldraw__hardReset = hardReset
 }
